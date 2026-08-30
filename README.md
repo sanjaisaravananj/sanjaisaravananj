@@ -1,134 +1,186 @@
 <div align="center">
 
-<a href="https://github.com/sanjaisaravananj">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1200&color=5CC8C8&center=true&vCenter=true&width=800&height=60&lines=Sanjaisaravanan+J;Full-Stack+Developer+%7C+AI%2FML+Enthusiast" alt="Sanjaisaravanan J" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=-apple-system%2CBlinkMacSystemFont%2CSegoe+UI%2CNoto+Sans%2CHelvetica%2CArial&weight=600&size=30&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=55&lines=Sanjaisaravanan+J" alt="Sanjaisaravanan J" />
 
 <p>
-B.Tech Information Technology student focused on building practical software,
-AI-powered applications, and reliable web systems.
+<b>Full-Stack Developer · AI/ML Enthusiast</b>
 </p>
 
 <p>
 <a href="https://github.com/sanjaisaravananj">
-<img src="https://img.shields.io/github/followers/sanjaisaravananj?style=flat-square&label=Followers&labelColor=161B22&color=2F81F7" />
+<img src="https://img.shields.io/github/followers/sanjaisaravananj?style=flat-square&label=Followers&labelColor=161B22&color=58A6FF" />
 </a>
 <a href="https://github.com/sanjaisaravananj?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-161B22?style=flat-square&logo=github&logoColor=5CC8C8" />
+<img src="https://img.shields.io/badge/Repositories-161B22?style=flat-square&logo=github&logoColor=F0F6FC" />
 </a>
 <a href="https://www.linkedin.com/in/sanjaisaravanan-j-309737348/">
-<img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=5CC8C8" />
+<img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF" />
 </a>
 <a href="https://leetcode.com/u/sanjaisaravanan_leetcode/">
-<img src="https://img.shields.io/badge/LeetCode-161B22?style=flat-square&logo=leetcode&logoColor=5CC8C8" />
+<img src="https://img.shields.io/badge/LeetCode-161B22?style=flat-square&logo=leetcode&logoColor=F0F6FC" />
 </a>
 </p>
 
 </div>
 
----
-
 ## About
 
-I'm an Information Technology student interested in **full-stack development, artificial intelligence, and problem solving**.
+I'm a B.Tech Information Technology student focused on **full-stack development and AI/ML**.
 
-I enjoy turning ideas into working software — from web applications and APIs to machine learning systems.
+I enjoy building practical applications, working with web technologies, and exploring machine learning solutions.
 
-Currently focused on improving **DSA, backend engineering, system design, and AI/ML development**.
+Currently improving my skills in **DSA, backend development, and software engineering**.
 
----
+## Tech Stack
 
-## Technical Stack
+<div align="center">
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td align="center" width="160"><b>Languages</b></td>
+<td>
 
-### Languages
-
-`C++` `Java` `Python` `JavaScript` `TypeScript` `PHP`
-
-### Frontend
-
-`React` `Next.js` `Tailwind CSS` `HTML` `CSS`
-
-### Backend
-
-`Node.js` `Express.js` `Spring Boot` `Flask`
+<img src="https://img.shields.io/badge/C%2B%2B-0D1117?style=flat-square&logo=cplusplus&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/PHP-0D1117?style=flat-square&logo=php&logoColor=58A6FF"/>
 
 </td>
+</tr>
 
-<td width="50%" valign="top">
+<tr>
+<td align="center"><b>Frontend</b></td>
+<td>
 
-### AI / Machine Learning
+<img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=58A6FF"/>
 
-`TensorFlow` `Keras` `OpenCV` `NumPy` `Pandas`
+</td>
+</tr>
 
-### Databases
+<tr>
+<td align="center"><b>Backend</b></td>
+<td>
 
-`MySQL` `PostgreSQL` `MongoDB` `DynamoDB`
+<img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=3FB950"/>
 
-### Cloud & Tools
+</td>
+</tr>
 
-`AWS` `Google Cloud` `Docker` `Git` `GitHub`
+<tr>
+<td align="center"><b>AI / ML</b></td>
+<td>
+
+<img src="https://img.shields.io/badge/TensorFlow-0D1117?style=flat-square&logo=tensorflow&logoColor=FF8C00"/>
+<img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=58A6FF"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center"><b>Database</b></td>
+<td>
+
+<img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=3FB950"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center"><b>Tools</b></td>
+<td>
+
+<img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F0F6FC"/>
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=F0F6FC"/>
 
 </td>
 </tr>
 </table>
 
----
+</div>
 
-## Selected Projects
+## Projects
+
+<div align="center">
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### PlacementGPT
-
-AI-assisted platform for placement preparation with resume analysis, interview preparation, learning roadmaps and career-focused tools.
-
-**Stack:** React · Vite · Tailwind · Node.js · Express · MongoDB
-
-</td>
 
 <td width="50%" valign="top">
 
 ### Legal Compass AI
 
-AI-powered platform designed to make legal information easier to understand through NLP-based assistance and multilingual support.
+AI-powered legal information assistant designed to make legal information easier to understand and access.
 
-**Stack:** AI · NLP · Web Technologies
+`AI` `NLP` `Web`
 
 </td>
+
+<td width="50%" valign="top">
+
+### Sentiment Analysis
+
+Machine learning project for classifying text sentiment using natural language processing techniques.
+
+`Python` `NLP` `Machine Learning`
+
+</td>
+
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
-### Rice Leaf Disease Detection
+### Chatbot Project
 
-CNN-based image classification system for identifying rice leaf diseases.
+Conversational application exploring chatbot development and automated user interaction.
 
-**Result:** 92% classification accuracy
-
-**Stack:** Python · TensorFlow · Keras · OpenCV
+`Python` `AI` `NLP`
 
 </td>
 
 <td width="50%" valign="top">
 
-### E-Commerce Platform
+### Fraud Detection
 
-Full-stack e-commerce application focused on a complete shopping workflow with authentication, payments and database integration.
+Machine learning project focused on identifying potentially fraudulent transactions from data.
 
-**Stack:** Next.js · TypeScript · PostgreSQL · Stripe
+`Python` `Machine Learning`
 
 </td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### Predictive Maintenance
+
+Machine learning project for predicting potential equipment failures using industrial data.
+
+`Python` `Machine Learning` `Pandas`
+
+</td>
+
+<td width="50%" valign="top">
+
+### Rice Disease Classification
+
+CNN-based image classification project for detecting diseases affecting rice leaves.
+
+`Python` `TensorFlow` `CNN`
+
+</td>
+
 </tr>
 </table>
 
----
+</div>
 
 ## Experience
 
@@ -139,74 +191,28 @@ Full-stack e-commerce application focused on a complete shopping workflow with a
 | Full-Stack Development Intern | Navodita Infotech           | Feb 2026 – Mar 2026 |
 | Machine Learning Intern       | Codveda Technologies        | Mar 2026 – Apr 2026 |
 
----
-
-## Current Focus
-
-```text
-DSA & Problem Solving
-Backend Engineering
-AI / Machine Learning
-System Design
-Cloud & DevOps
-```
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3500&pause=1500&color=5CC8C8&center=true&vCenter=true&width=600&height=30&lines=Learn+%E2%86%92+Build+%E2%86%92+Test+%E2%86%92+Improve" alt="Development cycle" />
-</p>
-
----
-
-## GitHub Activity
+## Currently Learning
 
 <div align="center">
 
-<a href="https://github.com/sanjaisaravananj">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=sanjaisaravananj&show_icons=true&hide_border=true&bg_color=0D1117&title_color=5CC8C8&icon_color=2F81F7&text_color=C9D1D9&count_private=true" />
-</a>
-
-<a href="https://github.com/sanjaisaravananj">
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjaisaravananj&layout=compact&hide_border=true&bg_color=0D1117&title_color=5CC8C8&text_color=C9D1D9&langs_count=6" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/sanjaisaravananj">
-<img src="https://github-readme-streak-stats.herokuapp.com?user=sanjaisaravananj&hide_border=true&background=0D1117&ring=5CC8C8&fire=2F81F7&currStreakLabel=5CC8C8&sideLabels=C9D1D9&currStreakNum=5CC8C8&sideNums=2F81F7&dates=6E7681" width="65%" />
-</a>
+`Data Structures & Algorithms` · `Backend Development` · `AI/ML` · `System Design`
 
 </div>
 
----
 
-## Contribution Activity
-
-<div align="center">
-
-<a href="https://github.com/sanjaisaravananj">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjaisaravananj&bg_color=0D1117&color=5CC8C8&line=2F81F7&point=5CC8C8&area=true&hide_border=true" width="95%" />
-</a>
-
-</div>
-
----
 
 ## Connect
 
 <div align="center">
 
 <a href="https://github.com/sanjaisaravananj">
-<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=5CC8C8" />
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F0F6FC" />
 </a>
 <a href="https://www.linkedin.com/in/sanjaisaravanan-j-309737348/">
-<img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=5CC8C8" />
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
 </a>
 <a href="https://leetcode.com/u/sanjaisaravanan_leetcode/">
-<img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=5CC8C8" />
+<img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=F0F6FC" />
 </a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0D1117,50:17202A,100:1F6FEB&section=footer" width="100%"/>
 
 </div>
