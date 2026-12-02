@@ -1,178 +1,218 @@
-&#x20;\<div align="center">
+<div align="center">
 
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=65&lines=Sanjai+Saravanan+J;Full-Stack+Developer;AI%2FML+Enthusiast;Building+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=32\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=750\&height=65\&lines=Sanjai+Saravanan+J;Full-Stack+Developer;AI%2FML+Enthusiast;Building+Ideas+Into+Reality)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=-apple-system%2CBlinkMacSystemFont%2CSegoe+UI%2CNoto+Sans%2CHelvetica%2CArial&weight=600&size=30&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=55&lines=Sanjaisaravanan+J" alt="Sanjaisaravanan J" />
 
-&#x20; \<h3>Full-Stack Developer | AI/ML Enthusiast | Aspiring Software Engineer\</h3>
+<p>
+<b>Full-Stack Developer · AI/ML Enthusiast</b>
+</p>
 
-&#x20; \<p>     \<img src="[https://komarev.com/ghpvc/?username=sanjaisaravananj&style=flat-square&color=58A6FF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=sanjaisaravananj\&style=flat-square\&color=58A6FF\&label=PROFILE+VIEWS)" />     \<img src="[https://img.shields.io/github/followers/sanjaisaravananj?style=flat-square&color=58A6FF&label=FOLLOWERS](https://img.shields.io/github/followers/sanjaisaravananj?style=flat-square\&color=58A6FF\&label=FOLLOWERS)" />   \</p>
+<p>
+<a href="https://github.com/sanjaisaravananj">
+<img src="https://img.shields.io/github/followers/sanjaisaravananj?style=flat-square&label=Followers&labelColor=161B22&color=58A6FF" />
+</a>
+<a href="https://github.com/sanjaisaravananj?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-161B22?style=flat-square&logo=github&logoColor=F0F6FC" />
+</a>
+<a href="https://www.linkedin.com/in/sanjaisaravanan-j-309737348/">
+<img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF" />
+</a>
+<a href="https://leetcode.com/u/sanjaisaravanan_leetcode/">
+<img src="https://img.shields.io/badge/LeetCode-161B22?style=flat-square&logo=leetcode&logoColor=F0F6FC" />
+</a>
+</p>
 
-&#x20; \<a href="[https://github.com/sanjaisaravananj](https://github.com/sanjaisaravananj)">     \<img src="[https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/sanjaisaravanan-j-309737348/](https://www.linkedin.com/in/sanjaisaravanan-j-309737348/)">     \<img src="[https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge\&logo=linkedin\&logoColor=58A6FF)" />   \</a>   \<a href="[https://leetcode.com/u/sanjaisaravanan_leetcode/](https://leetcode.com/u/sanjaisaravanan_leetcode/)">     \<img src="[https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116](https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge\&logo=leetcode\&logoColor=FFA116)" />   \</a>
+</div>
 
-\</div>
+## About
 
----
+I'm a B.Tech Information Technology student focused on **full-stack development and AI/ML**.
 
-## 👨‍💻 About Me
+I enjoy building practical applications, working with web technologies, and exploring machine learning solutions.
 
-```yaml
-name: Sanjai Saravanan J
-education: B.Tech Information Technology
-college: Sri Manakula Vinayagar Engineering College
-graduation: 2028
+Currently improving my skills in **DSA, backend development, and software engineering**.
 
-interests:
-  - Full-Stack Development
-  - Artificial Intelligence & Machine Learning
-  - Space Technology
-  - Software Engineering
+## Tech Stack
 
-currently_focusing:
-  - Data Structures & Algorithms
-  - Backend Development
-  - Problem Solving
-  - Building Real-World Projects
+<div align="center">
 
-goal: Become a skilled Software Engineer
-```
+<table>
+<tr>
+<td align="center" width="160"><b>Languages</b></td>
+<td>
 
-I'm an Information Technology student passionate about building practical software solutions and exploring emerging technologies.
+<img src="https://img.shields.io/badge/C%2B%2B-0D1117?style=flat-square&logo=cplusplus&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/PHP-0D1117?style=flat-square&logo=php&logoColor=58A6FF"/>
 
-I enjoy transforming ideas into applications, experimenting with AI/ML, and continuously improving my development skills.
+</td>
+</tr>
 
-**My philosophy:** Learn continuously. Build consistently. Improve relentlessly.
+<tr>
+<td align="center"><b>Frontend</b></td>
+<td>
 
-## ⚡ Technical Arsenal
+<img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=58A6FF"/>
 
-\<div align="center">
+</td>
+</tr>
 
-### Programming Languages
+<tr>
+<td align="center"><b>Backend</b></td>
+<td>
 
-\<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,php](https://skillicons.dev/icons?i=python,java,cpp,js,php)" />
+<img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=3FB950"/>
 
-### Frontend Development
+</td>
+</tr>
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
+<tr>
+<td align="center"><b>AI / ML</b></td>
+<td>
 
-### Backend Development
+<img src="https://img.shields.io/badge/TensorFlow-0D1117?style=flat-square&logo=tensorflow&logoColor=FF8C00"/>
+<img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=58A6FF"/>
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,flask,spring](https://skillicons.dev/icons?i=nodejs,flask,spring)" />
+</td>
+</tr>
 
-### AI / Machine Learning
+<tr>
+<td align="center"><b>Database</b></td>
+<td>
 
-\<img src="[https://skillicons.dev/icons?i=tensorflow,opencv](https://skillicons.dev/icons?i=tensorflow,opencv)" />
+<img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=3FB950"/>
 
-### Databases & Tools
+</td>
+</tr>
 
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,docker,aws](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,docker,aws)" />
+<tr>
+<td align="center"><b>Tools</b></td>
+<td>
 
-\</div>
+<img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F0F6FC"/>
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=F0F6FC"/>
 
-## 🚀 Featured Projects
+</td>
+</tr>
+</table>
 
-\<table> \<tr> \<td width="50%" valign="top">
+</div>
 
-### 🛰️ SatQuery AI
+## Projects
 
-AI-powered vision-language assistant for remote sensing and satellite imagery queries.
+<div align="center">
 
-**Technologies:** Next.js, TypeScript, FastAPI, Python, PyTorch
+<table>
+<tr>
 
-**Focus:** Space Technology · AI · Remote Sensing
+<td width="50%" valign="top">
 
-\</td> \<td width="50%" valign="top">
+### Legal Compass AI
 
-### ⚖️ Legal Compass AI
+AI-powered legal information assistant designed to make legal information easier to understand and access.
 
-AI-powered multilingual legal guidance platform designed to make legal information easier to understand and access.
+`AI` `NLP` `Web`
 
-**Technologies:** AI, NLP, Web Development
+</td>
 
-**Focus:** Artificial Intelligence · Accessibility
+<td width="50%" valign="top">
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+### Sentiment Analysis
 
-### 🤖 PlacementGPT
+Machine learning project for classifying text sentiment using natural language processing techniques.
 
-AI-powered placement preparation platform featuring resume analysis, ATS checking, and personalized learning roadmaps.
+`Python` `NLP` `Machine Learning`
 
-**Technologies:** AI, Full-Stack Development
+</td>
 
-**Focus:** Career Technology · Automation
+</tr>
 
-\</td> \<td width="50%" valign="top">
+<tr>
 
-### 🌾 Rice Leaf Disease Detection
+<td width="50%" valign="top">
 
-CNN-based image classification system for identifying diseases affecting rice leaves.
+### Chatbot Project
 
-**Technologies:** Python, TensorFlow, Keras, OpenCV
+Conversational application exploring chatbot development and automated user interaction.
 
-**Focus:** Deep Learning · Computer Vision
+`Python` `AI` `NLP`
 
-\</td> \</tr> \</table>
+</td>
 
-## 💼 Internship Experience
+<td width="50%" valign="top">
 
-| Organization         | Role                          | Duration            |
-| :------------------- | :---------------------------- | :------------------ |
-| Spaza Info Tech      | Web Development Intern        | May 2024            |
-| Uptricks Services    | AI Intern                     | Dec 2025 – Feb 2026 |
-| Navodita Infotech    | Full-Stack Development Intern | Feb – Mar 2026      |
-| Codveda Technologies | Machine Learning Intern       | Mar – Apr 2026      |
+### Fraud Detection
 
-## 📊 GitHub Analytics
+Machine learning project focused on identifying potentially fraudulent transactions from data.
 
-\<div align="center">
+`Python` `Machine Learning`
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sanjaisaravananj&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sanjaisaravananj\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />
+</td>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sanjaisaravananj&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sanjaisaravananj\&layout=compact\&theme=github_dark\&hide_border=true)" />
+</tr>
 
-\<br/>
+<tr>
 
-\<img width="65%" src="[https://streak-stats.demolab.com?user=sanjaisaravananj&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=sanjaisaravananj\&theme=github-dark-blue\&hide_border=true)" />
+<td width="50%" valign="top">
 
-\</div>
+### Predictive Maintenance
 
-## 📈 Contribution Activity
+Machine learning project for predicting potential equipment failures using industrial data.
 
-\<div align="center">
+`Python` `Machine Learning` `Pandas`
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sanjaisaravananj&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=sanjaisaravananj\&theme=github-compact\&hide_border=true\&area=true)" width="100%" />
+</td>
 
-\</div>
+<td width="50%" valign="top">
 
-## 🎯 Currently Learning
+### Rice Disease Classification
 
-\<div align="center">
+CNN-based image classification project for detecting diseases affecting rice leaves.
 
-\<img src="[https://img.shields.io/badge/Data_Structures\_&\_Algorithms-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116](https://img.shields.io/badge/Data_Structures_&_Algorithms-161B22?style=for-the-badge\&logo=leetcode\&logoColor=FFA116)" />
-\<img src="[https://img.shields.io/badge/Backend_Development-161B22?style=for-the-badge&logo=nodedotjs&logoColor=3FB950](https://img.shields.io/badge/Backend_Development-161B22?style=for-the-badge\&logo=nodedotjs\&logoColor=3FB950)" />
-\<img src="[https://img.shields.io/badge/AI\_&\_Machine_Learning-161B22?style=for-the-badge&logo=tensorflow&logoColor=FF8C00](https://img.shields.io/badge/AI_&_Machine_Learning-161B22?style=for-the-badge\&logo=tensorflow\&logoColor=FF8C00)" />
-\<img src="[https://img.shields.io/badge/Cloud_Computing-161B22?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900](https://img.shields.io/badge/Cloud_Computing-161B22?style=for-the-badge\&logo=amazonwebservices\&logoColor=FF9900)" />
+`Python` `TensorFlow` `CNN`
 
-\</div>
+</td>
 
-## 🤝 Let's Connect
+</tr>
+</table>
 
-\<div align="center">
+</div>
 
-I'm always interested in learning, collaborating, and building meaningful projects.
+## Experience
 
-\<a href="[https://github.com/sanjaisaravananj](https://github.com/sanjaisaravananj)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-161B22?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-161B22?style=for-the-badge\&logo=github)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/sanjaisaravanan-j-309737348/](https://www.linkedin.com/in/sanjaisaravanan-j-309737348/)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" />
-\</a>
-\<a href="[https://leetcode.com/u/sanjaisaravanan_leetcode/](https://leetcode.com/u/sanjaisaravanan_leetcode/)">
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-Practice-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116](https://img.shields.io/badge/LeetCode-Practice-161B22?style=for-the-badge\&logo=leetcode\&logoColor=FFA116)" />
-\</a>
+| Role                          | Organization                | Period              |
+| :---------------------------- | :-------------------------- | :------------------ |
+| Web Development Intern        | Spaaz Info Tech Pvt. Ltd.   | May 2024            |
+| AI Intern                     | Uptricks Services Pvt. Ltd. | Dec 2025 – Feb 2026 |
+| Full-Stack Development Intern | Navodita Infotech           | Feb 2026 – Mar 2026 |
+| Machine Learning Intern       | Codveda Technologies        | Mar 2026 – Apr 2026 |
 
-\<br/>\<br/>
+## Currently Learning
 
-### 💙 Code. Create. Conquer.
+<div align="center">
 
-\<sub>Building today. Innovating tomorrow. 🚀\</sub>
+`Data Structures & Algorithms` · `Backend Development` · `AI/ML` · `System Design`
 
-\</div>
+</div>
+
+
+
+## Connect
+
+<div align="center">
+
+<a href="https://github.com/sanjaisaravananj">
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F0F6FC" />
+</a>
+<a href="https://www.linkedin.com/in/sanjaisaravanan-j-309737348/">
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
+</a>
+<a href="https://leetcode.com/u/sanjaisaravanan_leetcode/">
+<img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=F0F6FC" />
+</a>
+
+</div>
