@@ -1,16 +1,15 @@
-# SANJAISARAVANAN J
+<!-- ANIMATED HEADER -->
 
-### Full-Stack Developer · AI/ML Enthusiast
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,50:0077B6,100:00CFFF&height=200&section=header&text=SANJAISARAVANAN%20J&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descAlignY=60&descSize=15" width="100%" /> </p>
 
-Building, experimenting, and learning something new every day.
+<!-- TYPING ANIMATION -->
 
-<p align="center">
-  <a href="https://github.com/sanjaisaravananj">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/sanjaisaravanan-j-309737348/">LinkedIn</a> ·
-  <a href="https://leetcode.com/u/sanjaisaravanan_leetcode/">LeetCode</a>
-</p>
+<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00CFFF&center=true&vCenter=true&width=600&lines=Building+ideas+into+applications;Exploring+AI+%26+Machine+Learning;Learning+Full-Stack+Development;Always+Experimenting.+Always+Building." alt="Typing SVG" /> </p>
 
----
+<p align="center"> <a href="https://github.com/sanjaisaravananj"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a> <a href="https://www.linkedin.com/in/sanjaisaravanan-j-309737348/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://leetcode.com/u/sanjaisaravanan_leetcode/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a> </p>
+
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=sanjaisaravananj&label=PROFILE+VIEWS&color=0077B6&style=flat-square" /> </p>
+
 
 ## 01 / About Me
 
