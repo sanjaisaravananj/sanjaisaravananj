@@ -98,11 +98,11 @@ Machine learning projects exploring fraud classification and predictive modellin
 
 ## 05 / Education
 
-**B.Tech — Information Technology**
+- **B.Tech — Information Technology** | Sri Manakula Vinayagar Engineering College | 2024 - 2028
 
-Sri Manakula Vinayagar Engineering College
+- **Diploma - Computer Science and Engineering** | AVC Polytechnic College | 2022 - 2025
 
-2024 – 2028
+- **SSLC** | Sri Kanchi sankara vidyalaya Matric.hr.sec.school | 2021 – 2022
 
 ---
 
