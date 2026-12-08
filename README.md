@@ -78,11 +78,6 @@ Conversational application exploring chatbot development and automated user inte
 
 `Python` `AI` `NLP`
 
-### 🛰️ SatQuery AI
-Vision-language assistant for answering natural-language queries about remote sensing data.
-
-`Next.js` `TypeScript` `FastAPI` `Python`
-
 ### 🧠 Fraud Detection & Predictive Maintenance
 Machine learning projects exploring fraud classification and predictive modelling.
 
