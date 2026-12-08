@@ -13,7 +13,7 @@
 
 ## 01 / About Me
 
-Hey! I'm Sanjai 👋
+Hey! I'm Sanjaisaravanan J 👋
 
 I'm a B.Tech Information Technology student interested in full-stack development, AI/ML, and building practical applications.
 
