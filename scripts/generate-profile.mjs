@@ -6,7 +6,7 @@ if (!token) throw new Error("GITHUB_TOKEN is required.");
 
 const now = new Date();
 const from = new Date(Date.UTC(now.getUTCFullYear(), 0, 1)).toISOString();
-const query = "query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){name followers{totalCount} repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name stargazerCount isFork languages(first:8,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}} contributionsCollection{contributionCalendar(from:$from,to:$to){totalContributions weeks{contributionDays{date contributionCount color}}}}}}";
+const query = "query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){name followers{totalCount} repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name stargazerCount isFork languages(first:8,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}} contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount color}}}}}}";
 const response = await fetch("https://api.github.com/graphql", {
   method: "POST",
   headers: { Authorization: "Bearer " + token, "Content-Type": "application/json", "User-Agent": "profile-engine" },
